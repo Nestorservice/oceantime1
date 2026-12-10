@@ -21,8 +21,8 @@ Application Progressive Web App de gestion du temps avec assistant vocal intelli
 |-----------|-------------|
 | **Frontend** | HTML5, CSS3, Bootstrap 5, JavaScript ES6+ |
 | **Backend** | Node.js, Express.js |
-| **Base de données** | LowDB (JSON) |
-| **Auth** | JWT (jsonwebtoken), bcrypt |
+| **Base de données** | SQLite (`better-sqlite3`) |
+| **Auth** | JWT (`jsonwebtoken`), `bcryptjs` |
 | **PWA** | Service Worker, Web App Manifest |
 | **TTS** | Web Speech API |
 | **Calendrier** | FullCalendar v5 |
@@ -30,9 +30,9 @@ Application Progressive Web App de gestion du temps avec assistant vocal intelli
 ## 📁 Structure du Projet
 
 ```
-time/
+oceantime1/
 ├── api/            # Routes API REST (auth, tasks, categories, blocks, pomodoro, stats, settings)
-├── db/             # Base de données LowDB
+├── db/             # Base de données SQLite
 ├── middleware/      # Middleware auth JWT
 ├── public/         # Frontend PWA
 │   ├── js/app/     # Logique applicative (app.js, api-client.js, tts-service.js, alarm-service.js)
@@ -48,14 +48,14 @@ time/
 
 ```bash
 # Cloner le repo
-git clone <url-du-repo>
-cd time
+git clone https://github.com/Nestorservice/oceantime1.git
+cd oceantime1
 
 # Installer les dépendances
-npm install
+npm ci
 
 # Lancer en développement
-node server.js
+npm run dev
 ```
 
 L'application sera disponible sur `http://localhost:3000`
